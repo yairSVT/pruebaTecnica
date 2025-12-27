@@ -1,0 +1,106 @@
+/* Estilo base del select */
+.estatus-select {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+  font-size: 0.9rem;
+  font-family: inherit;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.estatus-select:hover {
+  border-color: #4CAF50;
+}
+
+/* Focus */
+.estatus-select:focus {
+  outline: none;
+  border-color: #2196F3;
+  box-shadow: 0 0 0 2px rgba(33,150,243,0.2);
+}
+
+/* Opciones */
+.estatus-select option {
+  font-size: 0.9rem;
+}
+
+/* Ajuste dentro de la celda */
+.row-cell.estatus {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.table-container {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.table-header {
+  display: flex;
+  font-weight: bold;
+  color: white;
+}
+
+.header-cell {
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+}
+
+.header-cell.id { background-color: #4CAF50; }
+.header-cell.monto { background-color: #2196F3; }
+.header-cell.fecha { background-color: #FF9800; }
+.header-cell.frecuencia { background-color: #9C27B0; }
+.header-cell.descripcion { background-color: #009688; }
+.header-cell.estatus { background-color: #f44336; }
+
+.table-row {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+}
+
+.row-cell {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+}
+
+.table-row.odd {
+  background-color: #f9f9f9;
+}
+
+.table-row.even {
+  background-color: #ffffff;
+}
+
+.table-row:hover {
+  background-color: #e0f7fa;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.welcome-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.8rem;
+  color: #2d3436;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.user-name {
+  background: linear-gradient(120deg, #4a90e2, #63b3ed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: capitalize;
+}

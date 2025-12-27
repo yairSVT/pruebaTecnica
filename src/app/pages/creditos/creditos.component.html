@@ -1,0 +1,33 @@
+<h2 class="welcome-title">
+  Bienvenido, <span class="user-name">{{ persona }}</span>
+</h2>
+
+<div class="table-container">
+  <div class="table-header">
+    <div class="header-cell id">ID Crédito</div>
+    <div class="header-cell monto">Monto</div>
+    <div class="header-cell fecha">Fecha entrega</div>
+    <div class="header-cell frecuencia">Frecuencia</div>
+    <div class="header-cell descripcion">Descripción</div>
+    <div class="header-cell estatus">Estatus</div>
+  </div>
+
+  <div *ngFor="let c of creditos; let i = index" class="table-row" [ngClass]="{'odd': i % 2 === 0, 'even': i % 2 !== 0}">
+    <div class="row-cell id">{{ c.idCredito }}</div>
+    <div class="row-cell monto">{{ c.montoCredito | currency }}</div>
+    <div class="row-cell fecha">{{ c.fechaEntregaCredito | date:'shortDate' }}</div>
+    <div class="row-cell frecuencia">{{ c.frecuenciaPagos.frecuencia }}</div>
+    <div class="row-cell descripcion">{{ c.frecuenciaPagos.descripcion }}</div>
+<div class="row-cell estatus">
+  <select
+    class="estatus-select"
+    [(ngModel)]="c.estatusCredito.idEstatusCredito"
+    (change)="onCambioEstatus(c)"
+  >
+    <option *ngFor="let e of lstEstatus" [value]="e.idEstatusCredito">
+      {{ e.descripcion }}
+    </option>
+  </select>
+</div>
+  </div>
+</div>
